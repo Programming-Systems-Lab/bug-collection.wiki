@@ -1,5 +1,5 @@
 # Bug list with links
-## Curl (https://github.com/curl/curl)
+## [Curl](https://github.com/curl/curl)
 1. [IPv6 address in URL(DONE)](https://github.com/curl/curl/pull/3219)
 2. [FILE: fix CURLOPT_NOBODY and CURLOPT_HEADER output(DONE)](https://github.com/curl/curl/commit/e50a2002bd450a4800a165d2874ed79c95b33a07)
 3. [curl --local-port does not try last port in range(DONE)](https://github.com/curl/curl/issues/3251)
