@@ -1,4 +1,3 @@
-Markdown | Less | Pretty
+Program | Pass | Fail
 --- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
+wc-bug2 | * | 
