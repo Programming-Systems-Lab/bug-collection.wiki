@@ -9,8 +9,8 @@ Number | Program | is CVE | Pass | Fail | Notes
 7 | mv-bug1 | No | * |  | Race condition so have to run the buggy test multiple times
 8 | bf-bug1 | No | * |  |
 9 | b2sum-bug1 | No | * |  | Need to merge to master Makefile
-10 | curl-bug1 | No |  | * | Patch produce same result as buggy version
-11 | curl-bug2 | No |  | * | Patched test failed
+10 | curl-bug1 | No |  | * | works on Anthony's machine
+11 | curl-bug2 | No |  | * | Patched test works but exits with error
 12 | curl-bug3 | No |  | * | curl: (7) Couldn't connect to server (latest curl also fails)
 13 | curl-bug4 | Yes |  | * | both gives: could not resolve host
 14 | curl-bug5 | Yes | * |  |
