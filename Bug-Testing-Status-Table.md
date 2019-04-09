@@ -14,7 +14,7 @@ Number | Program | is CVE | Pass | Fail | Notes
 12 | curl-bug3 | No |  | * | curl: (7) Couldn't connect to server (latest curl also fails)
 13 | curl-bug4 | Yes |  | * | both gives: could not resolve host
 14 | curl-bug5 | Yes | * |  |
-15 | curl-bug6 | Yes |  | * | Same error message from both versions
+15 | curl-bug6 | Yes | * |  |
 16 | openssl-bug1 | No |  | * | Lack buggy input
 17 | wget-bug1 | No |  | * | Not reproducible bug (condition is never true)
 18 | wget-bug2 | Yes | * |  | need to merge to master makefile
