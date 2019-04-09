@@ -11,8 +11,8 @@ Number | Program | is CVE | Pass | Fail | Notes
 9 | b2sum-bug1 | No | * |  | Need to merge to master Makefile
 10 | curl-bug1 | No |  | * | works on Anthony's machine
 11 | curl-bug2 | No |  | * | Patched test works but exits with error
-12 | curl-bug3 | No |  | * | curl: (7) Couldn't connect to server (latest curl also fails)
-13 | curl-bug4 | Yes |  | * | both gives: could not resolve host
+12 | curl-bug3 | No | * |  | curl: (7) Couldn't connect to server (latest curl also fails)
+13 | curl-bug4 | Yes |  | * | Not reproducible
 14 | curl-bug5 | Yes | * |  |
 15 | curl-bug6 | Yes | * |  |
 16 | openssl-bug1 | No |  | * | Lack buggy input
