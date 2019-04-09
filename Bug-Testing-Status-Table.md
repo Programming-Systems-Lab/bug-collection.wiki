@@ -16,9 +16,9 @@ Number | Program | is CVE | Pass | Fail | Notes
 14 | curl-bug5 | Yes | * |  |
 15 | curl-bug6 | Yes |  | * | Same error message from both versions
 16 | openssl-bug1 | No |  | * | Lack buggy input
-17 | wget-bug1 | No |  | * | No clone-wget
+17 | wget-bug1 | No |  | * | Not reproducible bug (condition is never true)
 18 | wget-bug2 | Yes | * |  | need to merge to master makefile
 19 | nginx-bug1 | No | * |  | Different error messages, buggy one complains parameter being too long. Seems right.
-20 | nginx-bug3 | No |  | * | Building buggy version fails
-21 | sqlite-bug1 | No |  | * | Typo in makefile/ same error message in both versions
+20 | nginx-bug3 | No |  | * | ssl-client certificate
+21 | sqlite-bug1 | No |  | * | Not reproducible
 22 | redis-bug1 | No | * |  | need to put into makefile
