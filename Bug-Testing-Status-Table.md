@@ -30,3 +30,4 @@ Number | Program | is CVE | Pass | Fail | Notes
 28 | libpng-bug1 |  |  |  |
 29 | libpng-bug2 |  |  |  |
 30 | firefox-bug1 |  |  |  |
+Total |  | 4 | 19 |  | 
