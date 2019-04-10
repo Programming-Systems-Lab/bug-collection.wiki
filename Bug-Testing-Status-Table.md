@@ -20,10 +20,13 @@ Number | Program | is CVE | Pass | Fail | Notes
 18 | curl-bug9 |  | * |  |
 19 | curl-bug10 |  | * |  |
 20 | curl-bug11 |  | * |  | nginx has to be up
-16 | openssl-bug1 | No |  | * | Lack buggy input
-17 | wget-bug1 | No |  | * | Not reproducible bug (condition is never true)
-18 | wget-bug2 | Yes | * |  | need to merge to master makefile
-19 | nginx-bug1 | No | * |  | Not from repo and does not run nginx
-20 | nginx-bug3 | No |  | * | ssl-client certificate
-21 | sqlite-bug1 | No |  | * | Not reproducible
-22 | redis-bug1 | No | * |  | need to put into makefile
+21 | openssl-bug1 | No |  | * | Lack buggy input
+22 | wget-bug1 | No |  | * | Not reproducible bug (condition is never true)
+23 | wget-bug2 | Yes | * |  | need to merge to master makefile
+24 | nginx-bug1 | No | * |  | Not from repo and does not run nginx
+25 | nginx-bug3 | No |  | * | ssl-client certificate
+26 | sqlite-bug1 | No |  | * | Not reproducible
+27 | redis-bug1 | No | * |  | need to put into makefile
+28 | libpng-bug1 |  |  |  |
+29 | libpng-bug2 |  |  |  |
+30 | firefox-bug1 |  |  |  |
