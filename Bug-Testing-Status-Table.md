@@ -15,10 +15,15 @@ Number | Program | is CVE | Pass | Fail | Notes
 13 | curl-bug4 | Yes |  | * | Not reproducible
 14 | curl-bug5 | Yes | * |  |
 15 | curl-bug6 | Yes | * |  |
+16 | curl-bug7 |  |  |  |
+17 | curl-bug8 |  | * |  |
+18 | curl-bug9 |  | * |  |
+19 | curl-bug10 |  | * |  |
+20 | curl-bug11 |  | * |  | nginx has to be up
 16 | openssl-bug1 | No |  | * | Lack buggy input
 17 | wget-bug1 | No |  | * | Not reproducible bug (condition is never true)
 18 | wget-bug2 | Yes | * |  | need to merge to master makefile
-19 | nginx-bug1 | No | * |  | Different error messages, buggy one complains parameter being too long. Seems right.
+19 | nginx-bug1 | No | * |  | Not from repo and does not run nginx
 20 | nginx-bug3 | No |  | * | ssl-client certificate
 21 | sqlite-bug1 | No |  | * | Not reproducible
 22 | redis-bug1 | No | * |  | need to put into makefile
