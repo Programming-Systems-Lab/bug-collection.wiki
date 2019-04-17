@@ -9,8 +9,8 @@ Number | Program | is CVE | Pass | Fail | Notes
 7 | mv-bug1 | No | * |  | Race condition so have to run the buggy test multiple times
 8 | bf-bug1 | No | * |  |
 9 | b2sum-bug1 | No | * |  | Need to merge to master Makefile
-10 | curl-bug1 | No |  | * | works on Anthony's machine
-11 | curl-bug2 | No |  | * | Patched test works but exits with error
+10 | curl-bug1 | No | * |  |
+11 | curl-bug2 | No | * |  | Patched test works but exits with error
 12 | curl-bug4 | Yes |  | * | Not reproducible
 13 | curl-bug5 | Yes | * |  |
 14 | curl-bug6 | Yes | * |  |
@@ -24,9 +24,9 @@ Number | Program | is CVE | Pass | Fail | Notes
 22 | wget-bug2 | Yes | * |  | need to merge to master makefile
 23 | nginx-bug1 | No | * |  | Not from repo and does not run nginx
 24 | nginx-bug3 | No |  | * | ssl-client certificate
-25 | sqlite-bug1 | No |  | * | Not reproducible
+25 | sqlite-bug1 | No | * |  |
 26 | redis-bug1 | No | * |  | need to put into makefile
-27 | libpng-bug1 |  |  |  |
-28 | libpng-bug2 |  |  |  |
+27 | libpng-bug1 |  | * |  |
+28 | libpng-bug2 |  | * |  |
 29 | firefox-bug1 |  |  |  |
-Total |  | 4 | 19 |  | 
+Total |  | 4 | 24 |  | 
