@@ -4,3 +4,10 @@
 ### Machine Specs: 
 * Ubuntu 18.04 
 * x86_64 architecture
+
+### Depedencies
+* coreutils
+* automake
+* autoconf
+* make
+* cmake
