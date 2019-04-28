@@ -12,3 +12,6 @@
 * make
 * cmake
 * autopoint
+* bison
+* gperf
+* texinfo
