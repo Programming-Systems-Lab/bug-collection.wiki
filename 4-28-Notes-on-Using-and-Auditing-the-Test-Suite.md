@@ -1,11 +1,11 @@
 # Using the Bug Collection Notes on fresh machine 
 ---
 
-### Machine Specs: 
+## Machine Specs: 
 * Ubuntu 18.04 
 * x86_64 architecture
 
-### Depedencies
+## Depedencies
 * coreutils
 * automake
 * autoconf
