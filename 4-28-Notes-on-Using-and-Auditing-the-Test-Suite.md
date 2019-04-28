@@ -11,3 +11,4 @@
 * autoconf
 * make
 * cmake
+* autopoint
