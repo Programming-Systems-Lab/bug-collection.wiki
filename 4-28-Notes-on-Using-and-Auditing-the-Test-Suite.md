@@ -18,11 +18,14 @@
 * libtoolize (`apt get install libtool`)
 * libtool (`apt get install libtool-bin`)
 * openssl (`apt get install libssl-dev`)
+* getfattr (`apt get install attr`)
+
 
 ## Fully implemented
 * `curl-buggy-1`
 * `curl-buggy-2` -- requires libssl and doesn't work if a directory with the target name exists already
-* 
+* `curl-buggy-6`
+
 
 ## Found Bugs
 * `wc-buggy-1` -- error during build issue assigned to victor
