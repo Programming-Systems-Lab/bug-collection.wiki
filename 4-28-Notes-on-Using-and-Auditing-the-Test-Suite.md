@@ -16,15 +16,16 @@
 * gperf
 * texinfo
 * libtoolize (`apt get install libtool`)
+* libtool (`apt get install libtool-bin`)
 * openssl (`apt get install libssl-dev`)
 
 ## Fully implemented
 * `curl-buggy-1`
 * `curl-buggy-2` -- requires libssl and doesn't work if a directory with the target name exists already
-
 * 
 
 ## Found Bugs
 * `wc-buggy-1` -- error during build issue assigned to victor
 * ^^ applies to all core utils bugs
 * `curl-buggy-4` -- outputs the two error files bug not sure what I'm looking for here needs to be documented or fixed as diff shows both files being the same
+* `curl-buggy-5` -- needs documentation
