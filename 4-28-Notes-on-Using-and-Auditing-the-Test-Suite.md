@@ -15,3 +15,7 @@
 * bison
 * gperf
 * texinfo
+* libtoolize
+
+## Found Bugs
+* `wc-buggy-1`
