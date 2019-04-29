@@ -32,3 +32,4 @@
 * ^^ applies to all core utils bugs
 * `curl-buggy-4` -- outputs the two error files bug not sure what I'm looking for here needs to be documented or fixed as diff shows both files being the same
 * `curl-buggy-5` -- needs documentation
+* working on curl 7
