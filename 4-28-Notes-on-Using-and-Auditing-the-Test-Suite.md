@@ -15,11 +15,12 @@
 * bison
 * gperf
 * texinfo
-* libtoolize (`apt get install libtool`)
-* libtool (`apt get install libtool-bin`)
-* openssl (`apt get install libssl-dev`)
-* getfattr (`apt get install attr`)
+* libtoolize (`apt install libtool`)
+* libtool (`apt install libtool-bin`)
+* openssl (`apt install libssl-dev`)
+* getfattr (`apt install attr`)
 * flex
+* pcre (`apt install libpcre3 libpcre3-dev`)
 
 
 ## Fully implemented
