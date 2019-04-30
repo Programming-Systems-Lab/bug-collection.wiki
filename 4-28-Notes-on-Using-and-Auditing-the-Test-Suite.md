@@ -35,7 +35,8 @@
 * `curl-buggy-10` -- looks good needs documentation
 * `curl-buggy-11` -- looks good needs documentation
 * `wget-buggy-1` -- Not reproducible bug
-
+* `libpng-buggy-1` -- looks good needs documentation
+ 
 
 ## Found Bugs
 * `wc-buggy-1` -- error during build issue assigned to victor
