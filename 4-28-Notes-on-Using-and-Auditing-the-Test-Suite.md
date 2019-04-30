@@ -44,5 +44,7 @@
 * `openssl-buggy-1` -- missing clone openssl target and needs buggy input
 * `wget-buggy-2` -- fails on bootstrap can't run autoreconf for some reason
 * `nginx-buggy-1` -- doesn't seem to work quite right
+* `sqlite-buggy-1` -- not sure why this build fails
+
 
 
