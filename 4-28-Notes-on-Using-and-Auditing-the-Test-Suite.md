@@ -32,7 +32,7 @@
 * `curl-buggy-9` -- looks good needs documentation
 * `curl-buggy-10` -- looks good needs documentation
 * `curl-buggy-11` -- looks good needs documentation
-
+* `wget-buggy-1` -- Not reproducible bug
 
 
 ## Found Bugs
@@ -40,3 +40,4 @@
 * ^^ applies to all core utils bugs
 * `curl-buggy-4` -- outputs the two error files bug not sure what I'm looking for here needs to be documented or fixed as diff shows both files being the same
 * `openssl-buggy-1` -- missing clone openssl target and needs buggy input
+
