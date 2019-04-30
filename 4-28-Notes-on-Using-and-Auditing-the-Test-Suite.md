@@ -19,17 +19,24 @@
 * libtool (`apt get install libtool-bin`)
 * openssl (`apt get install libssl-dev`)
 * getfattr (`apt get install attr`)
+* flex
 
 
 ## Fully implemented
 * `curl-buggy-1`
 * `curl-buggy-2` -- requires libssl and doesn't work if a directory with the target name exists already
+* `curl-buggy-5` -- needs documentation
 * `curl-buggy-6`
 * `curl-buggy-7` -- Not sure how this will be replayed as this is an issue with the build process
+* `curl-buggy-8` -- looks good needs documentation
+* `curl-buggy-9` -- looks good needs documentation
+* `curl-buggy-10` -- looks good needs documentation
+* `curl-buggy-11` -- looks good needs documentation
+
 
 
 ## Found Bugs
 * `wc-buggy-1` -- error during build issue assigned to victor
 * ^^ applies to all core utils bugs
 * `curl-buggy-4` -- outputs the two error files bug not sure what I'm looking for here needs to be documented or fixed as diff shows both files being the same
-* `curl-buggy-5` -- needs documentation
+* `openssl-buggy-1` -- missing clone openssl target and needs buggy input
