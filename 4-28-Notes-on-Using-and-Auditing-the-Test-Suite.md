@@ -21,6 +21,7 @@
 * getfattr (`apt install attr`)
 * flex
 * pcre (`apt install libpcre3 libpcre3-dev`)
+* zlib (`apt install zlib1g zlib1g-dev`)
 
 
 ## Fully implemented
