@@ -47,5 +47,6 @@
 * `nginx-buggy-1` -- doesn't seem to work quite right
 * `sqlite-buggy-1` -- not sure why this build fails
 * `redis-buggy-1` -- not in the make file
+* `firefox-buggy-1` -- not in the make file
 
 
