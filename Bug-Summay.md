@@ -167,7 +167,7 @@
 * General Description: potential clrf attack with input link
 * Buggy version: 63c2aea2557b84640272629c7dc0caccab66ab6d
 * Patch version: 4d729e322fae359a1aefaafec1144764a54e8ad4
-* CVE: Yes
+* CVE: CVE-2017-6508
 * Input: ./wget-buggy-2-obj/bin/wget http://127.0.0.1%0d%0aCookie%3a hi%0a/
 ## Nginx: https://nginx.org/download
 24.
