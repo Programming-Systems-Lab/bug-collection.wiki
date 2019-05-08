@@ -146,7 +146,7 @@
 * CVE: No
 * Input: mkfifo p; ./src/df p
 21.
-* Link:
+* Link: [https://debbugs.gnu.org/cgi/bugreport.cgi?bug=28860](https://debbugs.gnu.org/cgi/bugreport.cgi?bug=28860)
 * General Description: Running b2sum with --check option, and simply providing a string "BLAKE2" with no trailing character raises segFault
 * Buggy version: f926f7ce0e0a224ef3a37a82e60fd3d7aaca906e
 * Patch version: cc19f63be3ad0f27c9ea7f223883b75917fda7fb
