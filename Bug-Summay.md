@@ -86,39 +86,70 @@
 * Patch version: da84249be6492ccfc5ecad32ac367fd06e9bdbef
 * CVE: No?
 * Input: 
-## Coreutils: git://git.sv.gnu.org/coreutils
+## Coreutils: https://github.com/coreutils/coreutils (mirrored from git://git.sv.gnu.org/coreutils)
 13.
-* Link: 
+* Link: [https://github.com/coreutils/coreutils/commit/a5202bd58531923ea9f93cc35ddeec5e3a8e0189](https://github.com/coreutils/coreutils/commit/a5202bd58531923ea9f93cc35ddeec5e3a8e0189)
 * General Description: the visible output of this printf is "how are you".  In either case, wc does not recognize the second space as white space, resulting in an incorrect word count
+* Bug#34524: wc: word count incorrect when words separated only by no-break space
 * Buggy version: 2ab2f7a422652a9ec887e08ca8935b44e9629505
 * Patch version: a5202bd58531923ea9f93cc35ddeec5e3a8e0189
 * CVE: No
 * Input: printf 'how are\xC2\xA0you\n' | LC_ALL=en_US.utf8 coreutils-wc-bug1/src/wc -w
 14.
-* Link: 
+* Link: [https://debbugs.gnu.org/cgi/bugreport.cgi?bug=23073](https://debbugs.gnu.org/cgi/bugreport.cgi?bug=23073)
 * General Description: wc reports wrong byte counts when using '--from-files0=-'
 * Buggy version: f071b04afaeefbf6c37a00986fec02b8df5e9560 
 * Patch version: 9944e4763bb178852727812e8b188540772384e2
 * CVE: No
 * Input: touch wc.small; \seq 10000 > wc.big; \printf '%s\0' wc.big wc.small | src/wc -c --files0-from=-
 15.
-* Link: 
+* Link: [https://debbugs.gnu.org/cgi/bugreport.cgi?bug=33468](https://debbugs.gnu.org/cgi/bugreport.cgi?bug=33468)
 * General Description: For select programs which accept only --help and --version options (in addition to non-option arguments), process these options before any other options.
 * Buggy version: 36b99b611309d8ef9634376d87149724850074a8
 * Patch version: 44af84263ed9398418f8366d08a1c20f3aed367e
 * CVE: No
 * Input: ./src/yes me --help
 16.
-* Link: 
-* General Description: 
-* Buggy version: 
-* Patch version: 
-* CVE: 
-* Input: 
+* Link: [https://debbugs.gnu.org/cgi/bugreport.cgi?bug=28507](https://debbugs.gnu.org/cgi/bugreport.cgi?bug=28507)
+* General Description: shred --remove will again repeatedly rename files with shortening names to attempt to hide the original length of the file name
+* Buggy version: 4cb3f4faa435820dc99c36b30ce93c7d01501f65
+* Patch version: c34f8d5c787e6f7f7a0fdcd5f8c8bcf845081584
+* CVE: No
+* Input: touch tset; ./src/shred -vu test
 17. 
-* Link: 
-* General Description: 
-* Buggy version: 
-* Patch version: 
-* CVE: 
-* Input: 
+* Link: [https://debbugs.gnu.org/cgi/bugreport.cgi?bug=30963](https://debbugs.gnu.org/cgi/bugreport.cgi?bug=30963)
+* General Description: ls -aA shows . and .. in an empty directory; Fix: 'ls -aA' is now equivalent to 'ls -A', since -A now overrides -a
+* Buggy version: 49b126bfc5ae78c8fd913699aa645c10187af1c5
+* Patch version: 8d6acfd853fe78f9b47fe3a317b55d904278f89f
+* CVE: No
+* Input: mkdir temp && cd temp; \../src/ls -aA;
+18.
+* Link: [https://debbugs.gnu.org/cgi/bugreport.cgi?bug=31335](https://debbugs.gnu.org/cgi/bugreport.cgi?bug=31335)
+* General Description: Don't fail immediately upon getting ELOOP when running stat() on the destination, rather proceeding if -f specified, allowing the link to be removed.  If the loop is not in the final component of the destination path, we still fail but at the subsequent unlink() stage
+* Buggy version: 694d10b71e418ef4ea68847185b73544fe03eae2
+* Patch1 version: a391007511cebe4a1731d85b4808499293c67173
+* Patch2 version: c732388fa1a47376c28bc4a55eadd73944ab711d
+* CVE: No
+* Input: ln -s self self; cat self; touch a; ./src/cp a self; ./src/cp -f a self;
+19.
+* Link: [https://github.com/coreutils/coreutils/commit/7e244891b0c41bbf9f5b5917d1a71c183a8367ac](https://github.com/coreutils/coreutils/commit/7e244891b0c41bbf9f5b5917d1a71c183a8367ac)
+* General Description: 'cp -n -u' and 'mv -n -u' now consistently ignore the -u option. Previously, this option combination suffered from race conditions that caused -u to sometimes override -n
+* Buggy version: 3f9b1b86b18777b996c81d40c64e1e3ede8ecbef
+* Patch version: 7e244891b0c41bbf9f5b5917d1a71c183a8367ac
+* CVE: No
+* Input: touch b && echo 'hello' >> b; touch a && echo 'world' >> a; ./src/mv -n -u a b;
+20.
+* Link: [https://debbugs.gnu.org/cgi/bugreport.cgi?bug=29038](https://debbugs.gnu.org/cgi/bugreport.cgi?bug=29038)
+* General Description: df no longer hangs when given a fifo argument
+* Buggy version: f89c20bdf7ccc033cbc22662e932fae7761754fc
+* Patch version: b04ce61958c1f1fc264950f8d3b6058f640ee491
+* CVE: No
+* Input: mkfifo p; ./src/df p
+21.
+* Link:
+* General Description: Running b2sum with --check option, and simply providing a string "BLAKE2" with no trailing character raises segFault
+* Buggy version: f926f7ce0e0a224ef3a37a82e60fd3d7aaca906e
+* Patch version: cc19f63be3ad0f27c9ea7f223883b75917fda7fb
+* CVE: No
+* Input: ./src/b2sum --check <<< BLAKE2
+22.
