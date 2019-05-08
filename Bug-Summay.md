@@ -152,6 +152,7 @@
 * Patch version: cc19f63be3ad0f27c9ea7f223883b75917fda7fb
 * CVE: No
 * Input: ./src/b2sum --check <<< BLAKE2
+## Wget: https://github.com/mirror/wget
 22. (wget-buggy-1)
 * Link: [https://github.com/mirror/wget/commit/7ddcebd61e170fb03d361f82bf8f5550ee62a1ae
 ](https://github.com/mirror/wget/commit/7ddcebd61e170fb03d361f82bf8f5550ee62a1ae
@@ -168,6 +169,7 @@
 * Patch version: 4d729e322fae359a1aefaafec1144764a54e8ad4
 * CVE: Yes
 * Input: ./wget-buggy-2-obj/bin/wget http://127.0.0.1%0d%0aCookie%3a hi%0a/
+## Nginx: https://nginx.org/download
 24.
 * Link: [https://trac.nginx.org/nginx/ticket/1557](https://trac.nginx.org/nginx/ticket/1557)
 * General Description: Nginx Bug parsing config file, if nginx.conf contains more than 300 lines of 20 blanks, test conf will fail
@@ -183,6 +185,7 @@
 * CVE: No
 * Input: ./nginx-1.13.0/objs/nginx -c $(current_dir)/nginx3.conf; \
 	curl -k https://example.com;
+## Sqlite: https://github.com/mackyle/sqlite
 26. (sqlite-buggy-1)
 * Link: [https://github.com/mackyle/sqlite/commit/59fa2969625bd593a601562e8416a6047f6f5142](https://github.com/mackyle/sqlite/commit/59fa2969625bd593a601562e8416a6047f6f5142)
 * General Description: Fix a potential problem with "INSERT INTO ... SELECT * FROM" (or VACUUM)
@@ -191,8 +194,9 @@
 * CVE: No
 * Buggy Input: ./sqlite_bug_reproduce_1.sh
 * Patch Input: ./sqlite_bug_patch_1.sh
+## Redis: https://github.com/antirez/redis
 27. (redis-buggy-1)
-* Link: 
+* Link: [https://github.com/antirez/redis/commit/e2c1f80b464a3a6dde961bb30bff9a39c17c6b29](https://github.com/antirez/redis/commit/e2c1f80b464a3a6dde961bb30bff9a39c17c6b29)
 * General Description: Fixed a serverPanic when sending an invalid command to a monitor client
 * Buggy version: 46a51cdcdc0bd92473163068c2ec3bef4dffe63c
 * Patch version: e2c1f80b464a3a6dde961bb30bff9a39c17c6b29
