@@ -26,7 +26,7 @@ Number | Program | is CVE | Pass | Fail | Notes
 24 | nginx-bug3 | No |  | * | ssl-client certificate
 25 | sqlite-bug1 | No | * |  |
 26 | redis-bug1 | No | * |  | need to put into makefile
-27 | libpng-bug1 |  | * |  |
+27 | libpng-bug1 | Yes | * |  |
 28 | libpng-bug2 |  | * |  |
 29 | firefox-bug1 |  |  |  |
 Total |  | 4 | 24 |  | 
