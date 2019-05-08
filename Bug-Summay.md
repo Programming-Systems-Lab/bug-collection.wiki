@@ -14,6 +14,13 @@
 * Patch version: 4849267197682e69cfa056c2bd7a44acd123a917
 * CVE: No
 * Input: -JO --location https://github.com/curl/curl/releases/download/curl-7_63_0/curl-7.63.0.tar.xz.asc SIZE = curl-7.63.0.tar.xz.asc
+28. (curl-buggy-5)
+* Link: https://curl.haxx.se/docs/CVE-2017-1000101.html
+* General Description: URL globbing out of bounds read
+* Buggy version: 0966b324d911423c81351fb12e9219f71cd63be8
+* Patch version: 5ca96cb84410270e233c92bf1b2583cba40c3fad
+* CVE: CVE-2017-1000101
+* Input: http://ur%20[0-60000000000000000000
 3. (curl-buggy-6)
 * Link: https://github.com/curl/curl/pull/3433
 * General Description: Related to CVE-2018-20483, when using --xattr flag, the file system could save the information about user name and password
