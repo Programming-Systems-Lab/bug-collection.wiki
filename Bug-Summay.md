@@ -152,4 +152,39 @@
 * Patch version: cc19f63be3ad0f27c9ea7f223883b75917fda7fb
 * CVE: No
 * Input: ./src/b2sum --check <<< BLAKE2
-22.
+22. (wget-buggy-1)
+* Link: [https://github.com/mirror/wget/commit/7ddcebd61e170fb03d361f82bf8f5550ee62a1ae
+](https://github.com/mirror/wget/commit/7ddcebd61e170fb03d361f82bf8f5550ee62a1ae
+)
+* General Description: Simple fix stops creating the log when using -O and -q in the background
+* Buggy version: 2f451dbf4e83c751f6bbba7ed26d90bf275fcbf7
+* Patch version: 7ddcebd61e170fb03d361f82bf8f5550ee62a1ae
+* CVE： No
+* Input: ./wget-buggy-1-obj/bin/wget -bq -O - www.google.com
+23. (wget-buggy-2)
+* Link: [https://nvd.nist.gov/vuln/detail/CVE-2017-6508](https://nvd.nist.gov/vuln/detail/CVE-2017-6508)
+* General Description: potential clrf attack with input link
+* Buggy version: 63c2aea2557b84640272629c7dc0caccab66ab6d
+* Patch version: 4d729e322fae359a1aefaafec1144764a54e8ad4
+* CVE: Yes
+* Input: ./wget-buggy-2-obj/bin/wget http://127.0.0.1%0d%0aCookie%3a hi%0a/
+24.
+* Link:
+* General Description:
+* Buggy version:
+* Patch version:
+* CVE:
+* Input:
+25.
+* Link:
+* General Description:
+* Buggy version:
+* Patch version:
+* CVE:
+* Input:
+26.'* Link:
+* General Description:
+* Buggy version:
+* Patch version:
+* CVE:
+* Input:
