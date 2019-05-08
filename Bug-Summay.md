@@ -169,22 +169,33 @@
 * CVE: Yes
 * Input: ./wget-buggy-2-obj/bin/wget http://127.0.0.1%0d%0aCookie%3a hi%0a/
 24.
-* Link:
-* General Description:
-* Buggy version:
-* Patch version:
-* CVE:
-* Input:
-25.
-* Link:
-* General Description:
-* Buggy version:
-* Patch version:
-* CVE:
-* Input:
-26.'* Link:
-* General Description:
-* Buggy version:
-* Patch version:
-* CVE:
-* Input:
+* Link: [https://trac.nginx.org/nginx/ticket/1557](https://trac.nginx.org/nginx/ticket/1557)
+* General Description: Nginx Bug parsing config file, if nginx.conf contains more than 300 lines of 20 blanks, test conf will fail
+* Buggy version: nginx-1.14.0
+* Patch version: nginx-1.15.6
+* CVE: No
+* Input: cp nginx1.conf nginx-1.14.0/conf/nginx.conf; ./nginx-1.14.0/objs/nginx -c $($(shell pwd))/nginx-1.15.6/conf/nginx.conf -t
+25. (nginx-buggy-3) (not reproducible)
+* Link: [https://trac.nginx.org/nginx/ticket/1464](https://trac.nginx.org/nginx/ticket/1464)
+* General Description: deals with a crashing bug when a certain config file is used
+* Buggy version: nginx-1.13.0
+* Patch version: nginx-1.15.6
+* CVE: No
+* Input: ./nginx-1.13.0/objs/nginx -c $(current_dir)/nginx3.conf; \
+	curl -k https://example.com;
+26. (sqlite-buggy-1)
+* Link: [https://github.com/mackyle/sqlite/commit/59fa2969625bd593a601562e8416a6047f6f5142](https://github.com/mackyle/sqlite/commit/59fa2969625bd593a601562e8416a6047f6f5142)
+* General Description: Fix a potential problem with "INSERT INTO ... SELECT * FROM" (or VACUUM)
+* Buggy version: 0ae3371797d89deb80f729e56c5af6851518e6bd
+* Patch version: b9338e8475463b29b7f05fb28c78c3f35a7ce814
+* CVE: No
+* Buggy Input: ./sqlite_bug_reproduce_1.sh
+* Patch Input: ./sqlite_bug_patch_1.sh
+27. (redis-buggy-1)
+* Link: 
+* General Description: Fixed a serverPanic when sending an invalid command to a monitor client
+* Buggy version: 46a51cdcdc0bd92473163068c2ec3bef4dffe63c
+* Patch version: e2c1f80b464a3a6dde961bb30bff9a39c17c6b29
+* CVE: No
+* Buggy Input: ./redis_bug.sh
+* Patch Input: ./redis_fix.sh
