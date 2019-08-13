@@ -201,6 +201,7 @@
 * CVE: No
 * Buggy Input: ./sqlite_bug_reproduce_1.sh
 * Patch Input: ./sqlite_bug_patch_1.sh
+* *NOTE:* build depends on tclsh `apt install tclsh`
 ## Redis: https://github.com/antirez/redis
 27. (redis-buggy-1)
 * Link: [https://github.com/antirez/redis/commit/e2c1f80b464a3a6dde961bb30bff9a39c17c6b29](https://github.com/antirez/redis/commit/e2c1f80b464a3a6dde961bb30bff9a39c17c6b29)
